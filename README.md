@@ -1,6 +1,6 @@
 # NvLog Block / Unblock
 
-Two PowerShell scripts that stop the NVIDIA display driver service from constantly rewriting its log file, `nvlog.nvlgstg`, which causes needless SSD writes while the PC is idle. This was seen with GeForce drivers 621.14 and 621.24.
+Two PowerShell scripts that stop the NVIDIA display driver service from constantly rewriting its log file, `nvlog.nvlgstg`, which causes needless SSD writes while the PC is idle. This was seen with GeForce drivers 621.14, 621.24 and still under 621.40 that was supposed to address the issue.
 
 ## Files
 
