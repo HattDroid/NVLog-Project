@@ -15,6 +15,9 @@ Two PowerShell scripts that stop the NVIDIA display driver service from constant
 
 After running the block script, check later that the file's `LastWriteTime` hasn't changed. If it hasn't, the block is working.
 
+> [!TIP]
+> If you're struggling to run the script, it may be necessary to enable execution in the file's properties.
+
 ## What it does
 
 The block script:
